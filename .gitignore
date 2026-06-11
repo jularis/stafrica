@@ -1,0 +1,17 @@
+# Laravel
+core/.env
+core/.env.*
+core/vendor/
+core/node_modules/
+core/storage/debugbar/
+core/storage/framework/views/
+core/storage/framework/sessions/
+core/storage/framework/cache/
+core/storage/logs/
+core/public/storage
+core/.phpunit.cache
+core/.phpunit.result.cache
+
+# OS
+.DS_Store
+Thumbs.db
